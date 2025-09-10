@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f5703431127d514c9a972ce86cf0860, type: 3}
+  m_Name: Potion
+  m_EditorClassIdentifier: 
+  name: Pocion
+  description: Recupera 20 PS
+  icon: {fileID: 21300000, guid: 99be715c1d2fe314c888c62c2f4be5c6, type: 3}
+  dropPrefab: {fileID: 7605949156345059817, guid: cd752b74ebd52c244bedc2a872e74203, type: 3}
+  type: 4
